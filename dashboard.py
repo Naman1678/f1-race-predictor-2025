@@ -74,7 +74,7 @@ try:
 
     # Show track image if available
     if race_option in track_images and os.path.exists(track_images[race_option]):
-        st.image(track_images[race_option], caption=f"{race_option} Track Layout", use_container_width=True)
+        st.image(track_images[race_option], caption=f"{race_option} Track Layout")
 
     # Check for sector columns
     sector_cols = ["Sector1Time (s)", "Sector2Time (s)", "Sector3Time (s)"]
