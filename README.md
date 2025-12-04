@@ -15,23 +15,24 @@ This project uses historical race data to predict lap times and race outcomes, w
 ## ⚙️ Installation
 1. Clone the repo:
    ```bash
-   git clone https://github.com/your-username/f1-race-predictor.git
-   cd f1-race-predictor
+   git clone https://github.com/kanishkdw/F1-race-predictor-2025.git
+   cd F1-race-predictor-2025
   
 2. Install dependencies:
      ```bash
-     Copy code
      pip install -r requirements.txt
       ```
 ## 🚀 Usage
 
 Run predictions for a specific race:
     
-    python src/main_china.py
+    python main_china.py
+    python main_japan.py
+    python main_australia.py
 
 Launch the dashboard:
 
-    streamlit run dashboard.py
+    python -m streamlit run dashboard.py
 
 
 ## 📊 Results
